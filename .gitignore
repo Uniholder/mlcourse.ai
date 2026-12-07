@@ -114,6 +114,8 @@ data/athlete_events.csv
 data/mobile_app_launches_sessions_payments.pkl
 data/aclImdb/
 data/jupyter_english/input/
+data/stackoverflow/
+data/aclImdb/
 
 # other stuff
 .DS_Store
